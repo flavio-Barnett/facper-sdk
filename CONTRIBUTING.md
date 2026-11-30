@@ -68,6 +68,8 @@ The linter enforces most of these; the rest are checked in review.
 
 If users can see your change, run `pnpm changeset` and describe it in one line. CI requires a changeset when `src/` changes. Releases are published from GitHub Actions only; nobody runs `npm publish` from a laptop.
 
+`package.json` has `"private": true` until the first release. This stops the release workflow from publishing anything to npm by accident. The PR that prepares `0.1.0` removes that line, and that PR needs the maintainer's approval.
+
 ## Architecture decisions
 
 Decisions that are not obvious are recorded in `docs/adr/`. Read them before changing how something works, and add a new ADR when you change a decision.

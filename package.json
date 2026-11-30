@@ -1,6 +1,7 @@
 {
   "name": "facper",
   "version": "0.0.0",
+  "private": true,
   "description": "Electronic invoicing for SUNAT (Peru) in TypeScript: calculate, validate, build UBL 2.1, sign and send in a few lines.",
   "keywords": [
     "sunat",
