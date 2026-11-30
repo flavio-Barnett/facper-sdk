@@ -1,0 +1,4 @@
+# Single-package repo. This file only holds pnpm settings.
+# Only the packages listed here may run install scripts. Add one only with a reason in the PR.
+onlyBuiltDependencies:
+  - esbuild # needed by tsup to install its native binary

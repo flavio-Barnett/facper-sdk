@@ -1,0 +1,21 @@
+name: Feature request
+description: A document type, SUNAT rule or API improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The real case you need to solve
+      description: Describe your business case. Features are added when a real user needs them.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How you would like the API to look
+      render: ts
+  - type: input
+    id: sunat
+    attributes:
+      label: SUNAT reference
+      description: Link to the guide, resolution or validation rule, if you have it.

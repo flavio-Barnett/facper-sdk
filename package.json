@@ -1,0 +1,100 @@
+{
+  "name": "facper",
+  "version": "0.0.0",
+  "description": "Electronic invoicing for SUNAT (Peru) in TypeScript: calculate, validate, build UBL 2.1, sign and send in a few lines.",
+  "keywords": [
+    "sunat",
+    "peru",
+    "facturacion-electronica",
+    "electronic-invoicing",
+    "ubl",
+    "cpe",
+    "factura",
+    "boleta",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Flavio Barnett",
+  "homepage": "https://github.com/flavio-Barnett/facper-sdk#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flavio-Barnett/facper-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flavio-Barnett/facper-sdk/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:smoke": "node test/smoke/esm.mjs && node test/smoke/cjs.cjs",
+    "check:package": "publint --strict && attw --pack . --profile node16",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test:coverage && pnpm build && pnpm test:smoke && pnpm check:package",
+    "changeset": "changeset",
+    "release": "pnpm build && changeset publish",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.5",
+    "@changesets/changelog-github": "2.0.0",
+    "@changesets/cli": "3.1.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@eslint/js": "10.0.1",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-import-resolver-typescript": "4.4.5",
+    "eslint-plugin-import-x": "4.18.1",
+    "eslint-plugin-n": "18.6.0",
+    "eslint-plugin-security": "4.2.1",
+    "globals": "17.14.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.1",
+    "publint": "0.3.25",
+    "tsup": "9.0.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  }
+}

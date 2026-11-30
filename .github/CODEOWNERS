@@ -1,0 +1,8 @@
+# Every change needs a review. These paths need the maintainer's review because
+# a mistake there leaks credentials, breaks signatures or ships a bad release.
+*                   @flavio-Barnett
+/src/signer/        @flavio-Barnett
+/src/transport/     @flavio-Barnett
+/package.json       @flavio-Barnett
+/pnpm-lock.yaml     @flavio-Barnett
+/.github/           @flavio-Barnett
