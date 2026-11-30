@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Secrets: never commit certificates, keys or env files
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+# Test certificates are generated on purpose and live only here
+!test/fixtures/certs/*.pem
